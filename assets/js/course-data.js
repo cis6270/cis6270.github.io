@@ -8,7 +8,7 @@ window.COURSE_DATA = {
     canvas: "https://canvas.upenn.edu/courses/1948454",
     ed: "https://edstem.org/us/courses/104834",
     syllabusPdf: "assets/docs/cis6270-syllabus-fall-2026.pdf?v=20261012",
-    updated: "November 19, 2026"
+    updated: "December 1, 2026"
   },
 
   staff: [
@@ -326,6 +326,15 @@ window.COURSE_DATA = {
       links: [
         { label: "Lecture Slides", url: "assets/docs/lectures/cis6270-lecture-6.3-2026-11-17.pdf" }
       ]
+    },
+    {
+      number: 23,
+      dates: ["2026-12-01"],
+      date: "December 1, 2026",
+      title: "Flow Maps for Discrete and Conditional Generation",
+      links: [
+        { label: "Lecture Slides", url: "assets/docs/lectures/cis6270-lecture-6.4-2026-12-01.pdf" }
+      ]
     }
   ],
 
@@ -365,7 +374,7 @@ window.COURSE_DATA = {
     ] },
     { date: "2026-11-24", displayDate: "Tue, Nov 24", type: "break", title: "No class", details: "" },
     { date: "2026-11-26", displayDate: "Thu, Nov 26", type: "break", title: "Thanksgiving Break", details: "November 26-29; no class." },
-    { date: "2026-12-01", displayDate: "Tue, Dec 1", type: "lecture", title: "Flow Maps for Discrete and Conditional Generation", details: "Flow map language models, discrete and stochastic flow maps, posterior sampling, reward guidance, and expanding flow maps for outputs of varying size." },
+    { date: "2026-12-01", displayDate: "Tue, Dec 1", type: "lecture", title: "Flow Maps for Discrete and Conditional Generation", details: "Flow map language models, categorical flow maps, strong stochastic flow maps, reward guidance, posterior sampling, and expanding flow maps for outputs of varying size." },
     { date: "2026-12-03", displayDate: "Thu, Dec 3", type: "lecture", title: "Optimal Transport and Schrödinger Bridges", details: "Couplings, entropy-regularized optimal transport, and Sinkhorn iterations. Continuous and discrete Schrödinger bridges, score and flow matching, and branching and interacting bridges for cell populations and molecular dynamics.", milestone: "Project 2 code and paper due at 8:30 a.m." },
     { date: "2026-12-04", displayDate: "Fri, Dec 4", type: "defense", title: "Project 2 Defenses", details: "ICML-Ready Paper: 10-minute presentation and 20-minute Q&A per group." }
   ]
