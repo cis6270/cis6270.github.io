@@ -8,7 +8,7 @@ window.COURSE_DATA = {
     canvas: "https://canvas.upenn.edu/courses/1948454",
     ed: "https://edstem.org/us/courses/104834",
     syllabusPdf: "assets/docs/cis6270-syllabus-fall-2026.pdf?v=20261012",
-    updated: "December 1, 2026"
+    updated: "December 3, 2026"
   },
 
   staff: [
@@ -334,6 +334,15 @@ window.COURSE_DATA = {
       title: "Flow Maps for Discrete and Conditional Generation",
       links: [
         { label: "Lecture Slides", url: "assets/docs/lectures/cis6270-lecture-6.4-2026-12-01.pdf" }
+      ]
+    },
+    {
+      number: 24,
+      dates: ["2026-12-03"],
+      date: "December 3, 2026",
+      title: "Optimal Transport and Schrödinger Bridges",
+      links: [
+        { label: "Lecture Slides", url: "assets/docs/lectures/cis6270-lecture-7.1-2026-12-03.pdf" }
       ]
     }
   ],
